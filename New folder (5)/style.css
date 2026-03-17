@@ -1,0 +1,477 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+
+
+body{
+    color: #EAEAEA;
+}
+
+
+.nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    gap: 81px;
+    background-color: #404040; 
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.5s;
+}
+
+.nav a:hover{
+    transform: scale(1.1);
+    color: #00FFC2;
+}
+
+
+
+@media (max-width: 600px){
+    .nav{
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 15px;
+    }
+
+    .nav a{
+        font-size: 15px;
+    }
+}
+
+/*mtavari conteineri*/
+.container{
+   width: 100%;
+   height: 300vh;
+   border: 1x solid black;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   position: relative;
+   background-color: #121212;
+
+}
+
+/*chemi foto*/
+.chemi-img{
+   width: 300px;
+   height: 300px;
+   display: flex;
+   justify-content: center;
+   top: 150px;
+   left: 12%;
+   border-radius: 50%;
+   position: absolute;
+}
+
+
+.chemi{
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.chemi:hover{
+    transform: scale(1.1);
+}
+
+
+/*ro chamosqrolavs aboutze*/
+.about{
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    color: white;
+    border: px solid white;
+    left: 0px;
+    transition: 0.3s;
+    top: 550px;    
+    padding: 80px 20px;
+}
+
+.about:hover{
+    transform: scale(1);
+}
+
+.about-title{
+    font-size: 40px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.about-title::after{
+    
+    width: 80px;
+    height: 3px;
+    background: #c5a47e;
+    display: block;
+    margin: 11px auto;
+}
+
+
+
+.about-box{
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 1.7;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center; 
+    font-size: 18px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+
+/*aboutis media*/
+@media (max-width:1200px){
+
+.about-box{
+    max-width:700px;
+}
+
+}
+
+@media (max-width:768px){
+
+.about{
+    padding:60px 15px;
+}
+
+.about-title{
+    font-size:30px;
+}
+
+.about-box{
+    width:90%;
+}
+
+}
+
+@media (max-width:480px){
+
+.about-title{
+    font-size:24px;
+}
+
+.about-box{
+    padding:20px;
+}
+
+}
+
+/*workiis kodebi9*/
+.work{
+    width: 100%;
+    min-height: 600px;
+    color: white;
+    position: absolute;
+    top: 991px;
+    left: 0px;
+    border: px solid white;
+    padding: 80px 20px 1p;
+    text-align: center;
+}
+
+.work-title{
+    font-size: 40px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.work-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.work-card{
+    width: 280px;
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.work-card:hover{
+    transform: translateY(11px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+.work-card h2{
+    margin-bottom: 15px;
+    color: #c5a47e;
+}
+
+.work-card p{
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/*workis meria*/
+@media (max-width:1200px){
+
+.work-container{
+    gap:26px;
+}
+
+}
+
+@media (max-width:768px){
+
+.work-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.work-card{
+    width:90%;
+}
+
+.work-title{
+    font-size:30px;
+}
+
+}
+
+@media (max-width:480px){
+
+.work-title{
+    font-size:24px;
+}
+
+.work-card{
+    padding:21px;
+}
+
+}
+
+
+/*gamocdileba*/
+.expertise{
+    width:100%;
+    min-height:600px;
+    color:white;
+    padding:80px 20px;
+    position: absolute;
+    left: 0px;
+    top: 1400px;
+    border: px solid white;
+    gap: 42px;
+    text-align:center;
+}
+
+.expertise-title{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.expertise-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 31.5px;
+}
+
+.skill{
+    width:260px;
+    background:#1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    transition: 0.3s;
+    gap: 49px;
+}
+
+.skill:hover{
+    transform:scale(1.1);
+}
+
+.skill h2{
+    color:#c5a47e;
+    margin-bottom:10px;
+}
+
+/*gamocdilebis media*/
+@media (max-width:768px){
+
+.expertise-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.skill{
+    width:90%;
+}
+
+.expertise-title{
+    font-size:28px;
+}
+
+}
+
+/*testimonialsis kodebiii*/
+.testimonials{
+    width: 100%;
+    min-height: 600px;
+    background: #121212;
+    color: white;
+    position: absolute;
+    top: 1790px;
+    left: 0px;
+    padding: 80px 20px;
+    text-align: center;
+    position: absolute;
+    
+    border: px solid white;
+   
+    
+}
+
+
+
+.testimonials-title{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.testimonials-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card{
+    width: 280px;
+    background: #1e1e1e;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 10px;
+    line-height: 1.6;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover{
+    transform: scale(1.1);
+}
+
+.testimonial-card h3{
+    margin-top: 15px;
+    color: #c5a47e;
+}
+
+/* testimopnialis media*/
+@media (max-width:768px){
+
+.testimonials-container{
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-card{
+    width: 90%;
+}
+
+.testimonials-title{
+    font-size: 28px;
+}
+
+}
+
+/*kontaktii da meshvelaa*/
+.contact{
+    width: 100%;
+    min-height: 500px;
+    background-color: #000000;
+    color: #EAEAEA;
+    padding: 80px 20px;
+    text-align: center;
+    position: absolute;
+    border: 1x solid white;
+    left: 0px;
+    top: 2440px;
+}
+
+.contact-title{
+    font-size: 40px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+}
+
+.contact-text{
+    max-width: 700px;
+    margin: auto;
+    color: #EAEAEA;
+    line-height: 1.7;
+    margin: 1;
+    margin-bottom: 40px;
+}
+
+.contact-info p{
+    margin: 10px 0;
+    font-size: 18px;
+
+}
+
+/*kontaktis mediaa*/
+@media (max-width: 768px){
+
+.contact{
+    padding: 61px 15px;
+}
+
+.contact-title{
+    font-size: 28px;
+}
+
+.contact-text{
+    width: 90%;
+}
+
+
+.contact-info{
+    display:  flex;
+    flex-direction: column;
+    align-items:  center;
+}
+
+}
+
